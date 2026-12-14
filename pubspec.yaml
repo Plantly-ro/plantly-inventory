@@ -11,7 +11,7 @@ dependencies:
     sdk: flutter
 
   # State + routing (per PLAN.md §"Package list")
-  flutter_riverpod: ^2.5.1
+  flutter_riverpod: ^3.5.0
   go_router: ^14.2.7
 
   # Lightweight prefs — for UI state (layout, theme). Drift handles the
